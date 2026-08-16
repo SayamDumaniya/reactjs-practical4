@@ -48,9 +48,9 @@ function ColorChanger() {
 
         {/* Student Details Footer Info */}
         <div className="border-t border-white/10 pt-4 text-xs opacity-75 space-y-1">
-          <p><span className="font-semibold">Student:</span> Manish kumar</p>
+          <p><span className="font-semibold">Student:</span> Sayam Dumaniya</p>
           <p><span className="font-semibold">Course:</span> BCA Hons (Semester V)</p>
-          <p><span className="font-semibold">City:</span> Aburoad</p>
+          <p><span className="font-semibold">City:</span> Surendranagr</p>
         </div>
       </div>
 
